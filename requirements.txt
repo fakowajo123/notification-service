@@ -1,0 +1,4 @@
+# notification-service/requirements.txt
+fastapi
+uvicorn
+pydantic
